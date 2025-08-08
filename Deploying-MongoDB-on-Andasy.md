@@ -91,4 +91,4 @@ andasy deploy
 ### Connecting to Database
 All apps in the same organization share the same Virtual Private Network that connect them together. `app-a` can reach to `app-b` using `app-b.internal`.
 
-For the case of our MongoDB, let's say we called our app `mongo-app`; then the connect URL would be `mongodb://[username:password@]mongo-app.internal:27017/`
+For the case of our MongoDB, let's say we called our app `mongo-app`; then the connect URL would be `mongodb://username:password@mongo-app.internal:27017/`
