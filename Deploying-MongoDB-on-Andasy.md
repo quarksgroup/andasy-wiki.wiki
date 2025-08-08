@@ -77,7 +77,7 @@ Replace `<volume-name>` with the name of the volume create on step 5
 
 7. Add MongoDB root password and username environment variables in your secrets
 ```bash
-andasy secrets set MONGO_INITDB_ROOT_USERNAME="root" MONGO_INITDB_ROOT_PASSWORD="your-password"
+andasy secrets set MONGO_INITDB_ROOT_USERNAME="root" MONGO_INITDB_ROOT_PASSWORD="password"
 ```
 > **_Remember to change your password to be something very strong._**
 
@@ -85,10 +85,10 @@ andasy secrets set MONGO_INITDB_ROOT_USERNAME="root" MONGO_INITDB_ROOT_PASSWORD=
 ```bash
 andasy deploy
 ```
-> You can not visit your app in Browser since MongoDB does not listen on HTTP server
+> You can not visit your app in the Browser since MongoDB does not listen on HTTP server
 
 
 ### Connecting to Database
 All apps in the same organization share the same Virtual Private Network that connect them together. `app-a` can reach to `app-b` using `app-b.internal`.
 
-For the case of our MongoDB, let's say we called our app `mongo-app`; then the connect URL would be `mongodb://username:password@mongo-app.internal:27017/`
+For the case of our MongoDB, let's say we called our app `mongo-app`; then the connect URL would be `mongodb://root:password@mongo-app.internal:27017/`
