@@ -1,4 +1,4 @@
-Welcome to the andasy-wiki wiki!
+Welcome to the Andasy wiki!
 
 Popular Wiki
 
